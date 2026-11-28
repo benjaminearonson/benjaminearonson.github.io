@@ -116,12 +116,6 @@
     document.getElementById("lesson-2-btn").disabled = true;
     document.getElementById("game-2-btn").disabled = true;
   }
-  else {
-    document.getElementById("lesson-2-btn").classList.remove("btn-disabled");
-    document.getElementById("game-2-btn").classList.remove("btn-disabled");
-    document.getElementById("lesson-2-btn").disabled = false;
-    document.getElementById("game-2-btn").disabled = false;
-  }
   if (sessionStorage.getItem("game-2-completed") == 0) {
     document.getElementById("lesson-3-btn").classList.add("btn-disabled");
     document.getElementById("game-3-btn").classList.add("btn-disabled");
