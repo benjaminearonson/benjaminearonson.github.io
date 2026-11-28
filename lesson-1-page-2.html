@@ -29,7 +29,9 @@
 
   <div class="audio-controls">
         <button id="pause" class="audio-button" onclick=
-        "document.getElementById('voiceover').pause();"><b>Pause</b></button>
+        "document.getElementById('voiceover').pause();
+        document.getElementById('pause').textContent = 'Resume';
+        "><b>Pause</b></button>
         <!-- Clicking this resets the sound to the beginning and plays it -->
         <button class="audio-button" onclick="document.getElementById('voiceover').currentTime = 0; 
         document.getElementById('voiceover').play();">
