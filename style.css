@@ -434,6 +434,7 @@ img:fullscreen {
   border: solid black 2px;
   border-radius: 10px;
   font-size: 1.3rem;
+  font-weight: bold;
 }
 
 .audio-button:hover {
