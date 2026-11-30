@@ -25,13 +25,26 @@
 
 <div class="lesson-title">
   <h1>Lesson 3: Shopping</h1>
-  <audio id="voiceover-1-1" src="lesson1-1-voiceover.mp3"></audio>
+  <audio id="voiceover" src="Lesson 3 Block 3.mp3"></audio>
 
-  <!-- Clicking this resets the sound to the beginning and plays it -->
-  <button class="audio-button" onclick="document.getElementById('voiceover-1-1').currentTime = 0; document.getElementById
-  ('voiceover-1-1').play();">
-    <b>Listen to this lesson</b>
-  </button>
+ <div class="audio-controls">
+        <button id="pause" class="audio-button" onclick=
+        "
+        if (document.getElementById('voiceover').paused) {
+            document.getElementById('pause').textContent = 'Pause';
+            document.getElementById('voiceover').play();
+        }
+        else {
+            document.getElementById('pause').textContent = 'Resume';
+            document.getElementById('voiceover').pause();
+        }
+        "><b>Pause</b></button>
+        <!-- Clicking this resets the sound to the beginning and plays it -->
+        <button class="audio-button" onclick="document.getElementById('voiceover').currentTime = 0; 
+        document.getElementById('voiceover').play();">
+        <b>Listen to this lesson</b>
+        </button>
+    </div>
 </div>
 
 <!-- progress bar (2/5) -->
