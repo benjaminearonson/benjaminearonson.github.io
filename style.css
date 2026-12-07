@@ -785,3 +785,9 @@ by game2.js script and then it adds the .clicked class to the button */
   color: white;
   background-color: #020066;
 }
+
+.lesson-1-image {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
