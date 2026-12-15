@@ -461,6 +461,7 @@ img:fullscreen {
   border-radius: 20px;
   padding: 0.3rem 0.5rem;
   background-color: white;
+  font-size: 1.5rem;
 }
 
 .about-box img {
